@@ -7,6 +7,7 @@ Copyright (c) 2026 Giorgi Kobaidze. See THIRD_PARTY_LICENSES for the license.
 The palette, frame, labels, data adapter and layout here are original to this repo.
 """
 
+import base64
 import hashlib
 import html
 import json
@@ -59,32 +60,25 @@ def frame_svg(height, body, title, desc, top=False, bottom=False, defs="", style
 
 
 def render_terminal():
-    art = [
-        "  ____  ____  ____  ____  ____  ",
-        " |    ||    ||    ||    ||    | ",
-        " | T  || E  || J  || A  || S  | ",
-        " |____||____||____||____||____| ",
-    ]
-    # Letterforms stay text based for compact, readable GitHub SVG rendering.
-    rows = [f'<text x="56" y="{120+i*23}" fill="{PINK if i == 2 else LAVENDER}" font-size="18" xml:space="preserve">{esc(line)}</text>' for i, line in enumerate(art)]
+    portrait_path = ASSETS / "asciify(1).png"
+    portrait = base64.b64encode(portrait_path.read_bytes()).decode("ascii")
     bio = [
-        ("hardware + software systems", "#e9e3f5"),
-        ("embedded systems · power & energy", LAVENDER),
-        ("signal processing · applied ML", LAVENDER),
-        ("building across hardware and software", MUTED),
+        ("I'm Tejas, a third-year ECE student.", TEXT),
+        ("Interested in embedded systems, signal", LAVENDER),
+        ("processing, and power electronics.", LAVENDER),
+        ("I like seeing if the hardware agrees.", MUTED),
     ]
-    about = "".join(f'<text x="500" y="{128+i*27}" font-size="15" fill="{color}"><tspan fill="{PINK}">›</tspan> {esc(line)}</text>' for i, (line, color) in enumerate(bio))
+    about = "".join(f'<text x="474" y="{128+i*34}" font-size="14" fill="{color}"><tspan fill="{PINK}">›</tspan> {esc(line)}</text>' for i, (line, color) in enumerate(bio))
     body = f'''<rect x="16" y="16" width="848" height="38" fill="#1a1128"/>
 <path d="M16 54H864" stroke="#5a426f"/><circle cx="38" cy="35" r="5" fill="#ef789e"/><circle cx="56" cy="35" r="5" fill="#c9a4e8"/><circle cx="74" cy="35" r="5" fill="#8f82ba"/>
-<text x="440" y="39" text-anchor="middle" font-size="12" letter-spacing="1" fill="{MUTED}">SAKURA.RUNTIME  /  IDENTITY CONSOLE</text>
+<text x="440" y="39" text-anchor="middle" font-size="12" letter-spacing="1" fill="{MUTED}">PROFILE TERMINAL  /  IDENTITY CONSOLE</text>
 <text x="56" y="86" font-size="14" fill="{MUTED}"><tspan fill="{PINK}">$</tspan> whoami --ascii</text>
-<g font-weight="700">{"".join(rows)}</g>
-<text x="56" y="232" font-size="13" letter-spacing="2" fill="{TEXT}">TEJASS1602</text>
-<path d="M462 82V254" stroke="{LAVENDER}" stroke-opacity=".25"/>
-<text x="500" y="92" font-size="12" letter-spacing="2" fill="{PINK}">ABOUT / FIELD NOTES</text>{about}
-<text x="56" y="288" font-size="12" fill="{MUTED}">focus: reliable systems · useful tools · thoughtful interfaces</text>
-<text x="810" y="288" text-anchor="end" font-size="12" fill="{MUTED}">/home/tejas</text>'''
-    svg = frame_svg(320, body, "Tejas · whoami", "ASCII identity terminal for Tejas, focused on embedded systems, power and energy, signal processing, applied machine learning, and software.")
+<image x="48" y="64" width="384" height="279" href="data:image/png;base64,{portrait}" preserveAspectRatio="xMidYMid meet"><title>ASCII portrait supplied by Tejas</title></image>
+<text x="56" y="352" font-size="11" letter-spacing="2" fill="{MUTED}">TEJAS // ASCII RENDER</text>
+<path d="M450 82V332" stroke="{LAVENDER}" stroke-opacity=".25"/>
+<text x="474" y="92" font-size="12" letter-spacing="2" fill="{PINK}">ABOUT / FIELD NOTES</text>{about}
+<text x="810" y="352" text-anchor="end" font-size="12" fill="{MUTED}">/home/tejas</text>'''
+    svg = frame_svg(400, body, "Tejas · whoami", "Tejas, a third-year ECE student interested in embedded systems, signal processing, and power electronics. ASCII portrait included.")
     (ASSETS / "whoami.svg").write_text(svg + "\n", encoding="utf-8")
 
 

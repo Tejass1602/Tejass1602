@@ -1,7 +1,7 @@
 """Frame the existing animated Sakura/Sylveon GIF in the profile console shell."""
 
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCE = ROOT / "assets" / "sakura-banner.gif"
@@ -23,7 +23,6 @@ def main():
         draw.ellipse((32, 29, 42, 39), fill="#ef789e")
         draw.ellipse((50, 29, 60, 39), fill="#c9a4e8")
         draw.ellipse((68, 29, 78, 39), fill="#8f82ba")
-        draw.text((440, 31), "SAKURA / NIGHT SIGNAL", anchor="mm", fill="#c9b5eb", font=ImageFont.load_default())
         canvas.paste(frame, (54, 60))
         draw = ImageDraw.Draw(canvas)
         draw.rectangle((54, 60, 825, 493), outline="#6a507e", width=1)
