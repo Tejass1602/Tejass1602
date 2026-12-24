@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="320" viewBox="0 0 880 320" role="img" aria-labelledby="title desc">
+<title id="title">Tejas · whoami</title><desc id="desc">ASCII identity terminal for Tejas, focused on embedded systems, power and energy, signal processing, applied machine learning, and software.</desc>
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#b69de8" stroke-opacity=".055"/></pattern>
+<filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="5"/></filter></defs>
+<rect x="16" y="0" width="848" height="320" fill="#0d0918"/><rect x="16" y="0" width="848" height="320" fill="url(#grid)"/>
+<rect x="16" y="16" width="848" height="38" fill="#1a1128"/>
+<path d="M16 54H864" stroke="#5a426f"/><circle cx="38" cy="35" r="5" fill="#ef789e"/><circle cx="56" cy="35" r="5" fill="#c9a4e8"/><circle cx="74" cy="35" r="5" fill="#8f82ba"/>
+<text x="440" y="39" text-anchor="middle" font-size="12" letter-spacing="1" fill="#a69ab9">SAKURA.RUNTIME  /  IDENTITY CONSOLE</text>
+<text x="56" y="86" font-size="14" fill="#a69ab9"><tspan fill="#f28bc7">$</tspan> whoami --ascii</text>
+<g font-weight="700"><text x="56" y="120" fill="#bda7ff" font-size="18" xml:space="preserve">  ____  ____  ____  ____  ____  </text><text x="56" y="143" fill="#bda7ff" font-size="18" xml:space="preserve"> |    ||    ||    ||    ||    | </text><text x="56" y="166" fill="#f28bc7" font-size="18" xml:space="preserve"> | T  || E  || J  || A  || S  | </text><text x="56" y="189" fill="#bda7ff" font-size="18" xml:space="preserve"> |____||____||____||____||____| </text></g>
+<text x="56" y="232" font-size="13" letter-spacing="2" fill="#e9e3f5">TEJASS1602</text>
+<path d="M462 82V254" stroke="#bda7ff" stroke-opacity=".25"/>
+<text x="500" y="92" font-size="12" letter-spacing="2" fill="#f28bc7">ABOUT / FIELD NOTES</text><text x="500" y="128" font-size="15" fill="#e9e3f5"><tspan fill="#f28bc7">›</tspan> hardware + software systems</text><text x="500" y="155" font-size="15" fill="#bda7ff"><tspan fill="#f28bc7">›</tspan> embedded systems · power &amp; energy</text><text x="500" y="182" font-size="15" fill="#bda7ff"><tspan fill="#f28bc7">›</tspan> signal processing · applied ML</text><text x="500" y="209" font-size="15" fill="#a69ab9"><tspan fill="#f28bc7">›</tspan> building across hardware and software</text>
+<text x="56" y="288" font-size="12" fill="#a69ab9">focus: reliable systems · useful tools · thoughtful interfaces</text>
+<text x="810" y="288" text-anchor="end" font-size="12" fill="#a69ab9">/home/tejas</text><path d="M16 0V320M864 0V320" fill="none" stroke="#bda7ff" stroke-opacity=".8" stroke-width="1.2"/><path d="" fill="none" stroke="#f28bc7" stroke-width="2"/>
+</svg>

@@ -1,14 +1,2 @@
 
-<div align="center">
-
-<img src="./assets/sakura-banner.gif" width="860" alt="ASCII Sylveon beneath a sakura tree" />
-
-<br><br>
-
-<img src="./fastfetch.svg" width="860" alt="Fastfetch system information" />
-
-<br><br>
-
-<img src="./contrib-heatmap.svg" width="860" alt="GitHub contribution heatmap" />
-
-</div>
+<div align="center"><div><img src="./assets/sakura-scene.gif" width="880" align="top" alt="Animated ASCII Sylveon beneath a sakura tree, framed as the opening scene of a midnight terminal" /></div><div><img src="./assets/whoami.svg" width="880" align="top" alt="Tejas ASCII identity terminal. Engineering interests: embedded systems, power and energy, signal processing, applied machine learning, and software." /></div><div><img src="./assets/contribution-city.svg" width="880" align="top" alt="Isometric night skyline with one day tile per GitHub contribution date. Building height and illuminated windows represent daily activity." /></div></div>
