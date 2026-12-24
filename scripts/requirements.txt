@@ -1,3 +1,4 @@
 # Daily automation only — this is what the GitHub Action installs.
 requests==2.32.3
 beautifulsoup4==4.12.3
+Pillow==11.1.0
