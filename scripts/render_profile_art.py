@@ -73,11 +73,11 @@ def render_terminal():
 <path d="M16 54H864" stroke="#5a426f"/><circle cx="38" cy="35" r="5" fill="#ef789e"/><circle cx="56" cy="35" r="5" fill="#c9a4e8"/><circle cx="74" cy="35" r="5" fill="#8f82ba"/>
 <text x="440" y="39" text-anchor="middle" font-size="12" letter-spacing="1" fill="{MUTED}">PROFILE TERMINAL  /  IDENTITY CONSOLE</text>
 <text x="56" y="86" font-size="14" fill="{MUTED}"><tspan fill="{PINK}">$</tspan> whoami --ascii</text>
-<image x="48" y="64" width="384" height="279" href="data:image/png;base64,{portrait}" preserveAspectRatio="xMidYMid meet"><title>ASCII portrait supplied by Tejas</title></image>
-<text x="56" y="352" font-size="11" letter-spacing="2" fill="{MUTED}">TEJAS // ASCII RENDER</text>
+<image x="73" y="100" width="320" height="233" href="data:image/png;base64,{portrait}" preserveAspectRatio="xMidYMid meet"><title>ASCII portrait supplied by Tejas</title></image>
+<text x="56" y="366" font-size="11" letter-spacing="2" fill="{MUTED}">TEJAS // ASCII RENDER</text>
 <path d="M450 82V332" stroke="{LAVENDER}" stroke-opacity=".25"/>
 <text x="474" y="92" font-size="12" letter-spacing="2" fill="{PINK}">ABOUT / FIELD NOTES</text>{about}
-<text x="810" y="352" text-anchor="end" font-size="12" fill="{MUTED}">/home/tejas</text>'''
+<text x="810" y="366" text-anchor="end" font-size="12" fill="{MUTED}">/home/tejas</text>'''
     svg = frame_svg(400, body, "Tejas · whoami", "Tejas, a third-year ECE student interested in embedded systems, signal processing, and power electronics. ASCII portrait included.")
     (ASSETS / "whoami.svg").write_text(svg + "\n", encoding="utf-8")
 
