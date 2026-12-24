@@ -63,10 +63,10 @@ def render_terminal():
     portrait_path = ASSETS / "asciify(1).png"
     portrait = base64.b64encode(portrait_path.read_bytes()).decode("ascii")
     bio = [
-        ("I'm Tejas, a third-year ECE student.", TEXT),
-        ("Interested in embedded systems, signal", LAVENDER),
-        ("processing, and power electronics.", LAVENDER),
-        ("I like seeing if the hardware agrees.", MUTED),
+        ("I'm Tejas, third-year ECE at BITS Goa.", TEXT),
+        ("Usually figuring out how things work:", LAVENDER),
+        ("circuits, embedded systems, GPU/CUDA.", LAVENDER),
+        ("Off-clock: sketches, anime, and manga.", MUTED),
     ]
     about = "".join(f'<text x="474" y="{128+i*34}" font-size="14" fill="{color}"><tspan fill="{PINK}">›</tspan> {esc(line)}</text>' for i, (line, color) in enumerate(bio))
     body = f'''<rect x="16" y="16" width="848" height="38" fill="#1a1128"/>
@@ -76,9 +76,9 @@ def render_terminal():
 <image x="73" y="100" width="320" height="233" href="data:image/png;base64,{portrait}" preserveAspectRatio="xMidYMid meet"><title>ASCII portrait supplied by Tejas</title></image>
 <text x="56" y="366" font-size="11" letter-spacing="2" fill="{MUTED}">TEJAS // ASCII RENDER</text>
 <path d="M450 82V332" stroke="{LAVENDER}" stroke-opacity=".25"/>
-<text x="474" y="92" font-size="12" letter-spacing="2" fill="{PINK}">ABOUT / FIELD NOTES</text>{about}
-<text x="810" y="366" text-anchor="end" font-size="12" fill="{MUTED}">/home/tejas</text>'''
-    svg = frame_svg(400, body, "Tejas · whoami", "Tejas, a third-year ECE student interested in embedded systems, signal processing, and power electronics. ASCII portrait included.")
+<text x="474" y="92" font-size="12" letter-spacing="2" fill="{PINK}">ABOUT ME</text>{about}
+<a href="https://portfolio-beige-gamma-8rodgnc9ba.vercel.app"><text x="810" y="366" text-anchor="end" font-size="12" fill="{LAVENDER}">portfolio ↗</text><title>Tejas’s portfolio on Vercel</title></a>'''
+    svg = frame_svg(400, body, "Tejas · whoami", "Tejas, a third-year ECE student at BITS Pilani, Goa. Interests include circuits, embedded systems, GPU architecture and CUDA. Outside coursework: sketching, anime, manga, and light novels. Visit the portfolio at portfolio-beige-gamma-8rodgnc9ba.vercel.app.")
     (ASSETS / "whoami.svg").write_text(svg + "\n", encoding="utf-8")
 
 
