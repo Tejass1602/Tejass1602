@@ -1,6 +1,6 @@
 
 <div align="center">
-  <div><img src="./assets/sakura-scene.gif?v=10" width="880" alt="Animated ASCII Sylveon beneath a sakura tree, framed as the opening scene of a midnight terminal" /></div>
-  <div><img src="./assets/whoami.svg" width="880" alt="Tejas, third-year ECE at BITS Goa, interested in circuits, embedded systems, and GPU/CUDA. ASCII portrait with a link to his portfolio." /></div>
-  <div><img src="./assets/contribution-city.svg" width="880" alt="Isometric night skyline with one day tile per GitHub contribution date. Building height and illuminated windows represent daily activity." /></div>
+  <div><img src="./assets/sakura-scene.gif?v=11" width="848" alt="Animated ASCII Sylveon beneath a sakura tree, framed as the opening scene of a midnight terminal" /></div>
+  <div><img src="./assets/whoami.svg" width="848" alt="Tejas, third-year ECE at BITS Goa, interested in circuits, embedded systems, and GPU/CUDA. ASCII portrait with a link to his portfolio." /></div>
+  <div><img src="./assets/contribution-city.svg" width="848" alt="Isometric night skyline with one day tile per GitHub contribution date. Building height and illuminated windows represent daily activity." /></div>
 </div>
